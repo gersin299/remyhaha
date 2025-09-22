@@ -1,27 +1,34 @@
-import { Switch, Route } from "wouter";
-import { queryClient } from "./lib/queryClient";
-import { QueryClientProvider } from "@tanstack/react-query";
-import { Toaster } from "@/components/ui/toaster";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import RedirectPage from "@/pages/redirect";
 
-function Router() {
-  return (
-    <Switch>
-      <Route path="/" component={RedirectPage} />
-      <Route path="*" component={RedirectPage} />
-    </Switch>
-  );
-}
+import { useEffect } from "react";
+import "./index.css";
 
 function App() {
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      window.location.href = "https://guns.lol/remyistg";
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Router />
-      </TooltipProvider>
-    </QueryClientProvider>
+    <div style={{
+      margin: 0,
+      padding: 0,
+      backgroundColor: 'black',
+      color: 'white',
+      fontFamily: 'Arial, sans-serif',
+      height: '100vh',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center'
+    }}>
+      <div style={{ textAlign: 'center' }}>
+        <h1 style={{ fontSize: '2rem', margin: 0 }}>
+          Redirecting...
+        </h1>
+      </div>
+    </div>
   );
 }
 
