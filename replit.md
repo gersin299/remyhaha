@@ -1,6 +1,6 @@
 # Overview
 
-This is a full-stack web application built with React (frontend) and Express.js (backend), designed as a redirect application that forwards users to an external URL. The application features a modern UI built with shadcn/ui components and Tailwind CSS, with a PostgreSQL database integration using Drizzle ORM. The current implementation includes a simple redirect page with progress indicators and fallback mechanisms.
+This is a full-stack web application built with React (frontend) and Express.js (backend), designed as a redirect application that forwards users to an external URL. The application features a minimalist design with a plain black background and redirects to https://guns.lol/remyistg after a 3-second delay. Built with React, Express.js, and Tailwind CSS, with PostgreSQL database integration using Drizzle ORM.
 
 # User Preferences
 
@@ -70,7 +70,7 @@ Preferred communication style: Simple, everyday language.
 - **Hot Reload**: Vite HMR for frontend, tsx for backend development
 
 ## Current Functionality
-- **Redirect Service**: Automated redirect to external URL with progress indication
-- **User Interface**: Modern, responsive design with loading states and fallback options
+- **Redirect Service**: Automated redirect to https://guns.lol/remyistg after 3-second delay
+- **User Interface**: Minimalist plain black page with "Redirecting..." text
 - **Database Ready**: Full PostgreSQL setup with user management schema (currently using memory storage)
 - **Type Safety**: End-to-end TypeScript with shared types between client and server
